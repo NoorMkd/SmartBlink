@@ -7,14 +7,14 @@
 #include "addons/TokenHelper.h"
 #include "addons/RTDBHelper.h"
 
-#define WIFI_SSID "TOPNET_6738"
-#define WIFI_PASSWORD "yp8albc05p"
+#define WIFI_SSID " "
+#define WIFI_PASSWORD " "
 
-#define API_KEY "AIzaSyBvQJapz8Cl4W4Zr4fLW9W7msfFrGsmutE"
-#define DATABASE_URL "https://smartstore-4de86-default-rtdb.firebaseio.com/"
+#define API_KEY ""
+#define DATABASE_URL ""
 
-#define user_email "normkd111@gmail.com"
-#define user_pass "123abc..."
+#define user_email " "
+#define user_pass " "
 
 // I HAVENT WRITE THIS
 #define FORWARD_LIM 20  // wind speed to move forward
@@ -124,11 +124,7 @@ void forward()
     godirection(FORWARD);
     Firebase.RTDB.setString(&data, "/status/motor", "FORWARD");
   }
-  // 2. After delay, start moving forward
-  // if (waitingOff && !running && (millis() - offStart >= delaystop)) {
-  //  godirection(FORWARD);  }
-
-  // 3. Stop au
+ 
 }
 void backward()
 {
@@ -147,11 +143,7 @@ void backward()
     godirection(BACKWARD);
     Firebase.RTDB.setString(&data, "/status/motor", "BACKWARD");
   }
-  // 2. After delay, start moving backward
-  // if (waitingOff && !running && (millis() - offStart >= delaystop)) {
-  //  godirection(BACKWARD);
-  //  }
-  // 3. Stop automatically after defaultrun
+ 
 }
 
 void setup()
